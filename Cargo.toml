@@ -1,0 +1,10 @@
+[package]
+name = "bobot"
+version = "0.1.0"
+edition = "2024"
+default-run = "bobot"
+
+[dependencies]
+mathru = { version = "0.16.2", default-features = false, features = ["native"] }
+peroxide = "0.43.1"
+
